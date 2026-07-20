@@ -1,0 +1,7 @@
+.env
+.agent_memory.db*
+
+# Downloaded model and atlas assets are installed locally, not committed.
+/molCCF/
+/agent_setup/atlas_data/*.h5ad
+!/agent_setup/atlas_data/ad_gene.h5ad

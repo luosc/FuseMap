@@ -19,7 +19,7 @@ dependencies = [
     "h5py>=3.9",
     "umap-learn>=0.5",
     # ── Deep learning ──
-    "torch==2.0.1",
+    "torch>=2.7,<2.8",
     "dgl==1.1.1",
     "sparse==0.14.0",
     "leidenalg==0.10.1",
@@ -28,12 +28,17 @@ dependencies = [
     "openai==1.82.1",
     "langchain==0.3.25",
     "langchain-community==0.3.24",
+    "langchain-core==0.3.63",
     "langchain-openai==0.3.18",
     "langchain-anthropic==0.3.14",
+    "langchain-text-splitters==0.3.8",
     "langgraph==0.4.7",
+    "langgraph-checkpoint==2.0.26",
+    "langgraph-checkpoint-sqlite==2.0.11",
     "langgraph-prebuilt==0.2.2",
     "langgraph-sdk==0.1.70",
     "langsmith==0.3.43",
+    "tavily-python>=0.5,<1",
     # ── Web UI ──
     "streamlit==1.45.1",
     "audio-recorder-streamlit==0.0.10",
@@ -56,7 +61,7 @@ build-backend = "hatchling.build"
 
 # ── uv-specific configuration ──
 [tool.uv]
-# PyTorch CUDA 11.7 wheel index (for torch==2.0.1+cu117)
+# PyTorch CUDA 12.8 wheel index (required for Blackwell GPUs)
 extra-index-url = [
-    "https://download.pytorch.org/whl/cu117",
+    "https://download.pytorch.org/whl/cu128",
 ]

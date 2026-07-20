@@ -1,0 +1,51 @@
+# Blackwell-capable PyTorch build. Install with the CUDA 12.8 index documented
+# in agent_setup/README.md.
+torch==2.7.1+cu128
+
+# FuseMap scientific and graph stack.
+numpy==1.26.2
+scanpy==1.9.3
+anndata==0.11.4
+scipy==1.15.3
+sparse==0.14.0
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+seaborn==0.13.2
+h5py==3.13.0
+umap-learn==0.5.7
+dgl==1.1.1
+dglgo==0.0.2
+leidenalg==0.10.1
+
+# Agent and UI stack.
+openai==1.82.1
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core==0.3.63
+langchain-openai==0.3.18
+langchain-anthropic==0.3.14
+langchain-text-splitters==0.3.8
+langgraph==0.4.7
+langgraph-checkpoint==2.0.26
+langgraph-checkpoint-sqlite==2.0.11
+langgraph-prebuilt==0.2.2
+langgraph-sdk==0.1.70
+langsmith==0.3.43
+ormsgpack==1.10.0
+pydantic==2.11.5
+pydantic-core==2.33.2
+pydantic-settings==2.9.1
+streamlit==1.45.1
+audio-recorder-streamlit==0.0.10
+plotly==6.1.2
+tavily-python>=0.5,<1
+
+# Additional package dependencies used by FuseMap.
+harmonypy==0.0.10
+easydict==1.13
+python-dotenv==1.1.0
+rdkit-pypi==2022.9.5
+tiktoken==0.9.0
+nvitop>=1.6.2
+gdown==6.1.0
