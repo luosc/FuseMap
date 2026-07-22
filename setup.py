@@ -14,6 +14,7 @@ setup(
         'sparse==0.14.0',
         'leidenalg==0.10.1',
         'dglgo==0.0.2',
+        "openpyxl>=3.1",
         "streamlit==1.45.1",
         "openai==1.82.1",
         "langchain_anthropic==0.3.14",

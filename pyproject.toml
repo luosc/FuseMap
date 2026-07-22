@@ -17,6 +17,7 @@ dependencies = [
     "matplotlib>=3.7",
     "seaborn>=0.12",
     "h5py>=3.9",
+    "openpyxl>=3.1",
     "umap-learn>=0.5",
     # ── Deep learning ──
     "torch>=2.7,<2.8",

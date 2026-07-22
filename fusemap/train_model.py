@@ -125,14 +125,12 @@ def pretrain_model(
         mode="min",
         factor=ModelType.lr_factor_pretrain.value,
         patience=ModelType.lr_patience_pretrain.value,
-        verbose=True,
     )
     scheduler_ae = ReduceLROnPlateau(
         optimizer_ae,
         mode="min",
         factor=ModelType.lr_factor_pretrain.value,
         patience=ModelType.lr_patience_pretrain.value,
-        verbose=True,
     )
 
     for epoch in tqdm(
@@ -380,14 +378,12 @@ def train_model(
         mode="min",
         factor=ModelType.lr_factor_final.value,
         patience=ModelType.lr_patience_final.value,
-        verbose=True,
     )
     scheduler_ae = ReduceLROnPlateau(
         optimizer_ae,
         mode="min",
         factor=ModelType.lr_factor_final.value,
         patience=ModelType.lr_patience_final.value,
-        verbose=True,
     )
 
     for epoch in tqdm(range(ModelType.epochs_run_final + 1, ModelType.n_epochs.value)):
@@ -962,14 +958,12 @@ def map_model(
         mode="min",
         factor=ModelType.lr_factor_pretrain.value,
         patience=ModelType.lr_patience_pretrain.value,
-        verbose=True,
     )
     scheduler_ae = ReduceLROnPlateau(
         optimizer_ae,
         mode="min",
         factor=ModelType.lr_factor_pretrain.value,
         patience=ModelType.lr_patience_pretrain.value,
-        verbose=True,
     )
 
     dataloader_pretrain_single_cycle = itertools.cycle(dataloader_pretrain_single)
