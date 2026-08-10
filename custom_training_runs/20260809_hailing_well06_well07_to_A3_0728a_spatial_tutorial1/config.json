@@ -1,0 +1,36 @@
+{
+  "run_id": "20260809_hailing_well06_well07_to_A3_0728a_spatial_tutorial1",
+  "tutorial_url": "https://fusemap.readthedocs.io/en/latest/notebooks/1_spatial_integration_imaging.html",
+  "author_source_root": "/software/lsc/code/fusemap",
+  "author_source_git_commit": "523a62927d6e09df8aba0cb442922c7cdfe4d54a",
+  "official_upstream_repository": "https://github.com/wanglab-broad/FuseMap",
+  "official_upstream_main_commit_at_launch": "f1824131be2a74f1f81f8e646ee6cd97ad2494fd",
+  "source_delta_from_upstream": "Blackwell runtime compatibility and downstream evaluation additions; FuseMap training differs only by removal of deprecated ReduceLROnPlateau verbose arguments",
+  "reference_inputs": [
+    {
+      "sample": "well06",
+      "path": "/stanley/WangLab/yiming/Hailing_well6n7_data/well06_reference.h5ad",
+      "sha256": "8e0464dca16ad68c13773959a2043af01d2590dfb45e5103c77e1fcbe45d21eb"
+    },
+    {
+      "sample": "well07",
+      "path": "/stanley/WangLab/yiming/Hailing_well6n7_data/well07_reference.h5ad",
+      "sha256": "1affcd62eb0668fc6d99e0e65dc5e9a4dfc29fe7cc62337d8a22d2fe62090ee4"
+    }
+  ],
+  "a3_source": "/stanley/WangLab/shuchen/projects/projectome/20260315-1k-1733gene/A3_0728a_readsvox2x2x1_full406_share/A3_celltyped_clean.h5ad",
+  "a3_source_sha256": "fa3f10e772deba8b1887e6767bc4076e18852cd2db695620899ee63aefd419a9",
+  "prepared_a3": "/data1/projectome/fusemap/20260805_hailing_well06_well07_to_A3_0728a_tutorial1/inputs/A3_0728a_fusemap_query.h5ad",
+  "work_root": "/data1/projectome/fusemap/20260809_hailing_well06_well07_to_A3_0728a_spatial_tutorial1",
+  "shared_output_root": "/stanley/WangLab/yiming/Hailing_well6n7_data/FuseMap_well06_well07_to_A3_0728a_spatial_tutorial1",
+  "comparison_control_run": "/data1/projectome/fusemap/20260805_hailing_well06_well07_to_A3_0728a_tutorial1",
+  "comparison_control_semantics": "author-supplied YHmodified expression-only no-spatial supplemental control",
+  "primary_reference_label": "Main_molecular_cell_type",
+  "sample_order": ["well06", "well07", "A3_0728a"],
+  "kneighbor": ["delaunay", "delaunay", "delaunay"],
+  "input_identity": ["ST", "ST", "ST"],
+  "random_seed": 0,
+  "smoke_reference_cells_per_class": 200,
+  "smoke_a3_cells": 10000,
+  "require_spatial_outputs": true
+}
