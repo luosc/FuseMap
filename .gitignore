@@ -5,3 +5,7 @@
 /molCCF/
 /agent_setup/atlas_data/*.h5ad
 !/agent_setup/atlas_data/ad_gene.h5ad
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
